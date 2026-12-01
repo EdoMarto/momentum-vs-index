@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "started_on": "2026-10-30",
   "start_capital": 10000.0,
   "benchmark": "SPY",
@@ -29,7 +29,8 @@
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ],
     "strategy": [
       10000.0,
@@ -51,7 +52,8 @@
       8731.14,
       8572.58,
       8535.23,
-      8787.44
+      8787.44,
+      9051.96
     ]
   },
   "benchmark_series": {
@@ -75,7 +77,8 @@
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ],
     "values": [
       10000.0,
@@ -97,112 +100,305 @@
       9557.64,
       9511.2,
       9483.67,
-      9637.43
+      9637.43,
+      9698.3
     ]
   },
   "holdings": [
     {
-      "ticker": "BBY",
-      "name": "Best Buy",
-      "weight": 0.06197367465002465
+      "ticker": "BDX",
+      "name": "Becton Dickinson",
+      "weight": 0.05000000000000001
+    },
+    {
+      "ticker": "TRV",
+      "name": "Travelers Companies (The)",
+      "weight": 0.05000000000000001
     },
     {
       "ticker": "MRNA",
       "name": "Moderna",
-      "weight": 0.05867528567562331
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "weight": 0.05703783805662563
-    },
-    {
-      "ticker": "HUM",
-      "name": "Humana",
-      "weight": 0.05565848063309096
-    },
-    {
-      "ticker": "RVTY",
-      "name": "Revvity",
-      "weight": 0.05482277838334916
+      "weight": 0.05
     },
     {
       "ticker": "CRL",
       "name": "Charles River Laboratories",
-      "weight": 0.05341336499331682
+      "weight": 0.05
     },
     {
-      "ticker": "IQV",
-      "name": "IQVIA",
-      "weight": 0.05308101666614028
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "weight": 0.05
     },
     {
-      "ticker": "ZBRA",
-      "name": "Zebra Technologies",
-      "weight": 0.05221214292597593
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "weight": 0.05
     },
     {
-      "ticker": "ILMN",
-      "name": "Illumina, Inc.",
-      "weight": 0.049605863225119166
+      "ticker": "ALLE",
+      "name": "Allegion",
+      "weight": 0.05
     },
     {
-      "ticker": "VEEV",
-      "name": "Veeva Systems",
-      "weight": 0.049379743409678545
+      "ticker": "MCK",
+      "name": "McKesson",
+      "weight": 0.05
     },
     {
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
-      "weight": 0.04934934000095996
+      "ticker": "BAX",
+      "name": "Baxter International",
+      "weight": 0.05
     },
     {
-      "ticker": "NTAP",
-      "name": "NetApp",
-      "weight": 0.04932635760196819
-    },
-    {
-      "ticker": "PSX",
-      "name": "Phillips 66",
-      "weight": 0.048709433463676226
-    },
-    {
-      "ticker": "VLO",
-      "name": "Valero Energy",
-      "weight": 0.046895116196555287
+      "ticker": "LH",
+      "name": "Labcorp",
+      "weight": 0.05
     },
     {
       "ticker": "MPC",
       "name": "Marathon Petroleum",
-      "weight": 0.04603335007737444
+      "weight": 0.05
     },
     {
-      "ticker": "P",
-      "name": "Everpure",
-      "weight": 0.045463973994181985
+      "ticker": "MTD",
+      "name": "Mettler Toledo",
+      "weight": 0.05
     },
     {
-      "ticker": "HPE",
-      "name": "Hewlett Packard Enterprise",
-      "weight": 0.04416444535740841
+      "ticker": "TECH",
+      "name": "Bio-Techne",
+      "weight": 0.05
     },
     {
-      "ticker": "DELL",
-      "name": "Dell Technologies",
-      "weight": 0.04250492967694256
+      "ticker": "AMGN",
+      "name": "Amgen",
+      "weight": 0.05
     },
     {
-      "ticker": "MU",
-      "name": "Micron Technology",
-      "weight": 0.041606668470166315
+      "ticker": "VLTO",
+      "name": "Veralto",
+      "weight": 0.05
     },
     {
-      "ticker": "DDOG",
-      "name": "Datadog",
-      "weight": 0.04008619654182185
+      "ticker": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
+      "weight": 0.05
+    },
+    {
+      "ticker": "ROP",
+      "name": "Roper Technologies",
+      "weight": 0.05
+    },
+    {
+      "ticker": "RVTY",
+      "name": "Revvity",
+      "weight": 0.049999999999999996
+    },
+    {
+      "ticker": "CAH",
+      "name": "Cardinal Health",
+      "weight": 0.049999999999999996
+    },
+    {
+      "ticker": "SWK",
+      "name": "Stanley Black & Decker",
+      "weight": 0.049999999999999996
     }
   ],
   "trades": [
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "ZBRA",
+      "name": "Zebra Technologies"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "VLO",
+      "name": "Valero Energy"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "VEEV",
+      "name": "Veeva Systems"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "PSX",
+      "name": "Phillips 66"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "PANW",
+      "name": "Palo Alto Networks"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "P",
+      "name": "Everpure"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "NTAP",
+      "name": "NetApp"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "MU",
+      "name": "Micron Technology"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "IQV",
+      "name": "IQVIA"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "ILMN",
+      "name": "Illumina, Inc."
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "HUM",
+      "name": "Humana"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "DELL",
+      "name": "Dell Technologies"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "DDOG",
+      "name": "Datadog"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "CRWD",
+      "name": "CrowdStrike"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "BBY",
+      "name": "Best Buy"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "VLTO",
+      "name": "Veralto"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "TRV",
+      "name": "Travelers Companies (The)"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "TECH",
+      "name": "Bio-Techne"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "SWK",
+      "name": "Stanley Black & Decker"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "ROP",
+      "name": "Roper Technologies"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "OKTA",
+      "name": "Okta, Inc."
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "MTD",
+      "name": "Mettler Toledo"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "MCK",
+      "name": "McKesson"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "LH",
+      "name": "Labcorp"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "CAH",
+      "name": "Cardinal Health"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "BDX",
+      "name": "Becton Dickinson"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "BAX",
+      "name": "Baxter International"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "AMGN",
+      "name": "Amgen"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "ALLE",
+      "name": "Allegion"
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "AJG",
+      "name": "Arthur J. Gallagher & Co."
+    },
     {
       "date": "2026-10-30",
       "action": "BUY",
@@ -326,13 +522,13 @@
   ],
   "metrics": {
     "strategy": {
-      "total_return": -0.12125599999999992,
-      "cagr": -0.814772825853979,
+      "total_return": -0.09480400000000011,
+      "cagr": -0.6907352240824007,
       "max_drawdown": -0.16582399999999997
     },
     "benchmark": {
-      "total_return": -0.036256999999999984,
-      "cagr": -0.3822965028987326,
+      "total_return": -0.03017000000000003,
+      "cagr": -0.3029815206111076,
       "max_drawdown": -0.10041638948431764
     }
   }

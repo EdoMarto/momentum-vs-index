@@ -19,3 +19,35 @@ date,action,ticker,name
 2026-10-30,BUY,VEEV,Veeva Systems
 2026-10-30,BUY,VLO,Valero Energy
 2026-10-30,BUY,ZBRA,Zebra Technologies
+2026-11-30,BUY,AJG,Arthur J. Gallagher & Co.
+2026-11-30,BUY,ALLE,Allegion
+2026-11-30,BUY,AMGN,Amgen
+2026-11-30,BUY,BAX,Baxter International
+2026-11-30,BUY,BDX,Becton Dickinson
+2026-11-30,BUY,CAH,Cardinal Health
+2026-11-30,BUY,LH,Labcorp
+2026-11-30,BUY,MCK,McKesson
+2026-11-30,BUY,MTD,Mettler Toledo
+2026-11-30,BUY,OKTA,"Okta, Inc."
+2026-11-30,BUY,REGN,Regeneron Pharmaceuticals
+2026-11-30,BUY,ROP,Roper Technologies
+2026-11-30,BUY,SWK,Stanley Black & Decker
+2026-11-30,BUY,TECH,Bio-Techne
+2026-11-30,BUY,TRV,Travelers Companies (The)
+2026-11-30,BUY,VLTO,Veralto
+2026-11-30,SELL,BBY,Best Buy
+2026-11-30,SELL,CRWD,CrowdStrike
+2026-11-30,SELL,DDOG,Datadog
+2026-11-30,SELL,DELL,Dell Technologies
+2026-11-30,SELL,HPE,Hewlett Packard Enterprise
+2026-11-30,SELL,HUM,Humana
+2026-11-30,SELL,ILMN,"Illumina, Inc."
+2026-11-30,SELL,IQV,IQVIA
+2026-11-30,SELL,MU,Micron Technology
+2026-11-30,SELL,NTAP,NetApp
+2026-11-30,SELL,P,Everpure
+2026-11-30,SELL,PANW,Palo Alto Networks
+2026-11-30,SELL,PSX,Phillips 66
+2026-11-30,SELL,VEEV,Veeva Systems
+2026-11-30,SELL,VLO,Valero Energy
+2026-11-30,SELL,ZBRA,Zebra Technologies
