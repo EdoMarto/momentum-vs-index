@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "started_on": "2026-10-30",
   "start_capital": 10000.0,
   "benchmark": "SPY",
@@ -43,7 +43,8 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-23"
     ],
     "strategy": [
       10000.0,
@@ -79,7 +80,8 @@
       8629.37,
       8704.52,
       8791.84,
-      8905.3
+      8905.3,
+      8980.25
     ]
   },
   "benchmark_series": {
@@ -117,7 +119,8 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-23"
     ],
     "values": [
       10000.0,
@@ -153,109 +156,110 @@
       9191.23,
       9211.75,
       9515.96,
-      9679.25
+      9679.25,
+      9718.41
     ]
   },
   "holdings": [
     {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
-      "weight": 0.0539820916674392
+      "weight": 0.054232229021861124
     },
     {
       "ticker": "OKTA",
       "name": "Okta, Inc.",
-      "weight": 0.05271110798910028
+      "weight": 0.05267212786681306
     },
     {
       "ticker": "RVTY",
       "name": "Revvity",
-      "weight": 0.052319808694934834
+      "weight": 0.051699701893261396
     },
     {
       "ticker": "LH",
       "name": "Labcorp",
-      "weight": 0.052202280708384764
-    },
-    {
-      "ticker": "CRL",
-      "name": "Charles River Laboratories",
-      "weight": 0.05132634387495339
-    },
-    {
-      "ticker": "AMGN",
-      "name": "Amgen",
-      "weight": 0.05121672837686483
+      "weight": 0.05166047009800128
     },
     {
       "ticker": "MRNA",
       "name": "Moderna",
-      "weight": 0.05121118995272778
+      "weight": 0.05153831254893075
     },
     {
-      "ticker": "TECH",
-      "name": "Bio-Techne",
-      "weight": 0.05090015717185982
+      "ticker": "CRL",
+      "name": "Charles River Laboratories",
+      "weight": 0.05128471243762747
     },
     {
-      "ticker": "MTD",
-      "name": "Mettler Toledo",
-      "weight": 0.0502180712984991
+      "ticker": "AMGN",
+      "name": "Amgen",
+      "weight": 0.05119438553497261
     },
     {
       "ticker": "MCK",
       "name": "McKesson",
-      "weight": 0.049992629806167144
+      "weight": 0.05085989025313538
     },
     {
-      "ticker": "MPC",
-      "name": "Marathon Petroleum",
-      "weight": 0.04957350916220864
-    },
-    {
-      "ticker": "VLTO",
-      "name": "Veralto",
-      "weight": 0.049368180266465486
+      "ticker": "TECH",
+      "name": "Bio-Techne",
+      "weight": 0.05047533506058683
     },
     {
       "ticker": "BAX",
       "name": "Baxter International",
-      "weight": 0.04912615514427614
-    },
-    {
-      "ticker": "AJG",
-      "name": "Arthur J. Gallagher & Co.",
-      "weight": 0.04910376360033802
+      "weight": 0.049926476878152416
     },
     {
       "ticker": "CAH",
       "name": "Cardinal Health",
-      "weight": 0.048899536189112185
+      "weight": 0.04991467223215608
+    },
+    {
+      "ticker": "MPC",
+      "name": "Marathon Petroleum",
+      "weight": 0.049462178269233346
+    },
+    {
+      "ticker": "MTD",
+      "name": "Mettler Toledo",
+      "weight": 0.049435907661561154
+    },
+    {
+      "ticker": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
+      "weight": 0.04908987643910927
+    },
+    {
+      "ticker": "VLTO",
+      "name": "Veralto",
+      "weight": 0.0490619451130527
     },
     {
       "ticker": "BDX",
       "name": "Becton Dickinson",
-      "weight": 0.048586926488333376
-    },
-    {
-      "ticker": "ALLE",
-      "name": "Allegion",
-      "weight": 0.04798086502924271
+      "weight": 0.04896719343781545
     },
     {
       "ticker": "TRV",
       "name": "Travelers Companies (The)",
-      "weight": 0.04773102528729796
+      "weight": 0.04784084224747553
+    },
+    {
+      "ticker": "ALLE",
+      "name": "Allegion",
+      "weight": 0.04762787032113237
     },
     {
       "ticker": "ROP",
       "name": "Roper Technologies",
-      "weight": 0.04750717673716603
+      "weight": 0.046688364362238416
     },
     {
       "ticker": "SWK",
       "name": "Stanley Black & Decker",
-      "weight": 0.046042452554628396
+      "weight": 0.04636750832288347
     }
   ],
   "trades": [
@@ -574,13 +578,13 @@
   ],
   "metrics": {
     "strategy": {
-      "total_return": -0.10947000000000007,
-      "cagr": -0.5570756974086459,
+      "total_return": -0.10197500000000004,
+      "cagr": -0.5168876817928594,
       "max_drawdown": -0.16582399999999997
     },
     "benchmark": {
-      "total_return": -0.032074999999999965,
-      "cagr": -0.204662231382028,
+      "total_return": -0.028159000000000045,
+      "cagr": -0.1756807784392178,
       "max_drawdown": -0.10041638948431764
     }
   }
