@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "started_on": "2026-10-30",
   "start_capital": 10000.0,
   "benchmark": "SPY",
@@ -47,7 +47,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "strategy": [
       10000.0,
@@ -87,7 +88,8 @@
       8980.25,
       9057.05,
       9030.28,
-      9115.04
+      9115.04,
+      9105.31
     ]
   },
   "benchmark_series": {
@@ -129,7 +131,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "values": [
       10000.0,
@@ -169,109 +172,110 @@
       9718.41,
       9795.03,
       9773.2,
-      9742.63
+      9742.63,
+      9654.5
     ]
   },
   "holdings": [
     {
       "ticker": "OKTA",
       "name": "Okta, Inc.",
-      "weight": 0.05569424728166111
+      "weight": 0.05840920748329838
     },
     {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
-      "weight": 0.05367149665402522
-    },
-    {
-      "ticker": "CRL",
-      "name": "Charles River Laboratories",
-      "weight": 0.05179406162957866
-    },
-    {
-      "ticker": "LH",
-      "name": "Labcorp",
-      "weight": 0.051476957640922784
+      "weight": 0.05322640528763845
     },
     {
       "ticker": "MRNA",
       "name": "Moderna",
-      "weight": 0.05112040596640906
+      "weight": 0.052985489659915064
+    },
+    {
+      "ticker": "CRL",
+      "name": "Charles River Laboratories",
+      "weight": 0.051698805084891664
+    },
+    {
+      "ticker": "LH",
+      "name": "Labcorp",
+      "weight": 0.051225988462607515
     },
     {
       "ticker": "MCK",
       "name": "McKesson",
-      "weight": 0.05104588520853093
+      "weight": 0.05102791217140264
     },
     {
       "ticker": "RVTY",
       "name": "Revvity",
-      "weight": 0.05101589166674542
+      "weight": 0.0504371562110021
     },
     {
       "ticker": "AMGN",
       "name": "Amgen",
-      "weight": 0.05072580464337874
+      "weight": 0.05038574444925644
     },
     {
       "ticker": "MPC",
       "name": "Marathon Petroleum",
-      "weight": 0.05031268997663396
+      "weight": 0.05030756578106843
     },
     {
       "ticker": "CAH",
       "name": "Cardinal Health",
-      "weight": 0.049882109239530605
+      "weight": 0.050084066077032335
     },
     {
       "ticker": "TECH",
       "name": "Bio-Techne",
-      "weight": 0.04972894922190235
-    },
-    {
-      "ticker": "AJG",
-      "name": "Arthur J. Gallagher & Co.",
-      "weight": 0.04933577269425286
-    },
-    {
-      "ticker": "MTD",
-      "name": "Mettler Toledo",
-      "weight": 0.049187902764047615
-    },
-    {
-      "ticker": "VLTO",
-      "name": "Veralto",
-      "weight": 0.04916617936264834
+      "weight": 0.04978205221388181
     },
     {
       "ticker": "BDX",
       "name": "Becton Dickinson",
-      "weight": 0.04910430520357488
+      "weight": 0.04900770631872914
+    },
+    {
+      "ticker": "VLTO",
+      "name": "Veralto",
+      "weight": 0.04893903056263524
+    },
+    {
+      "ticker": "MTD",
+      "name": "Mettler Toledo",
+      "weight": 0.048817596055294114
+    },
+    {
+      "ticker": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
+      "weight": 0.04879242701362932
     },
     {
       "ticker": "BAX",
       "name": "Baxter International",
-      "weight": 0.04823797991426679
+      "weight": 0.0481216243556224
     },
     {
       "ticker": "TRV",
       "name": "Travelers Companies (The)",
-      "weight": 0.04775710283858014
+      "weight": 0.04746575188996486
     },
     {
       "ticker": "ALLE",
       "name": "Allegion",
-      "weight": 0.047697772705395415
+      "weight": 0.04744182298870255
     },
     {
       "ticker": "ROP",
       "name": "Roper Technologies",
-      "weight": 0.047254412728214554
+      "weight": 0.04699764409601007
     },
     {
       "ticker": "SWK",
       "name": "Stanley Black & Decker",
-      "weight": 0.045790072659700434
+      "weight": 0.04484600383741763
     }
   ],
   "trades": [
@@ -590,13 +594,13 @@
   ],
   "metrics": {
     "strategy": {
-      "total_return": -0.08849599999999991,
-      "cagr": -0.43110731613882414,
+      "total_return": -0.08946900000000002,
+      "cagr": -0.42948260181221254,
       "max_drawdown": -0.16582399999999997
     },
     "benchmark": {
-      "total_return": -0.02573700000000012,
-      "cagr": -0.146769394636457,
+      "total_return": -0.03454999999999997,
+      "cagr": -0.18984807211497157,
       "max_drawdown": -0.10041638948431764
     }
   }
